@@ -1,0 +1,38 @@
+{
+  "package": "research/acquire-ms4-19830710",
+  "base_commit": "9795ae8e87ba525d57b7cb6a135abb8a9eb34c56",
+  "seed": "7eca6acc788dd56c016d01daa6ff2309",
+  "evidence_level": "author-checked",
+  "scientifically_accepted": false,
+  "image_measured": false,
+  "external_parents_not_committed": [
+    {
+      "url": "https://archive.stsci.edu/cgi-bin/dss_search?v=poss2ukstu_blue&r=243.160909&d=-12.756915&e=J2000&h=70.0&w=70.0&f=fits&c=none",
+      "sha256": "97a283429d7050aaab517a96ba78f430b5df7129a16c6cb28c0311d50c86a785",
+      "bytes": 12280320
+    },
+    {
+      "url": "https://archive.stsci.edu/cgi-bin/dss_search?v=poss2ukstu_blue&r=243.190845&d=-12.727581&e=J2000&h=66.0&w=66.0&f=fits&c=none",
+      "sha256": "1c16955f0aff8a71e59741ee1b7a30b627d4ffcf1bbfb71c1628d69913077a24",
+      "bytes": 10926720
+    }
+  ],
+  "files": {
+    ".gitattributes": "8c8648244d87d13dd601dbb005b6de02a17a0b52f712ff51cf7a8537d1e65522",
+    "README.md": "e2a6079026d1d2c6257394128371d560554a9ba813f1a2c758a348586d298cac",
+    "check.log": "dea4d5caf82126494062f665a00b4ff904afcfdff223ff6cf3c033949fd1095e",
+    "check_s655.py": "4388a643bf141044d43a213759c889887d8ea12399ba25ad97de09877576cf64",
+    "compare.log": "109803a5d52f611e4784e5533edb2b2610d34aa6c6857fd4b9cd1a1a90a01fca",
+    "compare_routes.py": "0278dbf842b6013b06f3b0837d4097c735d21557903b14d53c032a179c0e4d5b",
+    "data/S655-03YK-19830710-sub.fits": "42439f0e85b3d252cff2478e89f7baf8bf15ced1dd80a6229bb078ad14902013",
+    "data/S655-03YK-70arcmin.original-header.txt": "6d1afb722ccb9e49ef24d379dc907a8c53596621c9e600fb98551d56b8c8c5ee",
+    "data/other-routes.json": "ff094f5b542886b421f29d3ac34c1660a6dbeccb31d7b3e6e6b210b4f4c47c9d",
+    "data/stsci-bisect-1arcmin.json": "599b8a33b1353ba0f59105443b8e8e038fd9028174e37345c632c44ed899b92a",
+    "data/stsci-s655-66arcmin-route2.json": "cce9a6710ffb89aa019850509aa5b751ae2bcc00b44c482ba77aec1e26b3a143",
+    "data/stsci-s655-70arcmin-repeat.json": "2a6e10fa4e8bdbd50743397f5f269ac68c5fb3f971fe4e6b99796e93d12f1173",
+    "data/stsci-s655-70arcmin.json": "1e47547dfa71440b5d646702aca9142d1af91fe2dee93fff0d22fd6a4a38a788",
+    "data/stsci-walk-1arcmin.json": "d081d0c13a524482b4785a6d98a5dee8121df7ca41557f22ce46fea5d87df76a",
+    "record_other_routes.py": "189e0d912d6e0eeae699b17326d53ba98cf38e4f1029c57daa1d2ba531b49a8a",
+    "stsci_walk.py": "b96367db7ce2f726af94c52d691164ea4b5bc1c278260ac6100d5e3981fbcce8"
+  }
+}
