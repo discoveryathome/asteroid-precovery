@@ -1,0 +1,62 @@
+{
+  "probe/big/walk_f0.180_s70.fits": {
+    "sha256": "97a283429d7050aaab517a96ba78f430b5df7129a16c6cb28c0311d50c86a785",
+    "REGION": "S655",
+    "PLATEID": "03YK",
+    "CNPIX": [
+      706,
+      10774
+    ],
+    "shape": [
+      2472,
+      2472
+    ],
+    "published_position_plate_pix": [
+      811.4402914716177,
+      13112.407544136959
+    ]
+  },
+  "probe/route2/walk_f0.170_s66.fits": {
+    "sha256": "1c16955f0aff8a71e59741ee1b7a30b627d4ffcf1bbfb71c1628d69913077a24",
+    "REGION": "S655",
+    "PLATEID": "03YK",
+    "CNPIX": [
+      715,
+      10907
+    ],
+    "shape": [
+      2331,
+      2331
+    ],
+    "published_position_plate_pix": [
+      811.4402914716177,
+      13112.407544136959
+    ]
+  },
+  "plate_pix_disagreement": 0.0,
+  "window_plate_pix_x0y0": [
+    735,
+    13036
+  ],
+  "window_shapes": [
+    [
+      153,
+      153
+    ],
+    [
+      153,
+      153
+    ]
+  ],
+  "window_pixels_identical": true,
+  "header_keys_differing_excluding_cutout_geometry": [
+    "CD1_1",
+    "CD1_2",
+    "CD2_1",
+    "CD2_2",
+    "CRPIX1",
+    "CRPIX2",
+    "CRVAL1",
+    "CRVAL2"
+  ]
+}

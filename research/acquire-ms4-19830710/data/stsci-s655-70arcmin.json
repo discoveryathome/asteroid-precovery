@@ -1,0 +1,21 @@
+[
+  {
+    "fraction": 0.18,
+    "tag": "walk_f0.180_s70",
+    "url": "https://archive.stsci.edu/cgi-bin/dss_search?v=poss2ukstu_blue&r=243.160909&d=-12.756915&e=J2000&h=70.0&w=70.0&f=fits&c=none",
+    "retrieved_at": "2026-11-30T20:10:14.514987+00:00",
+    "http_status": 200,
+    "content_type": "image/x-fits",
+    "bytes": 12280320,
+    "sha256": "97a283429d7050aaab517a96ba78f430b5df7129a16c6cb28c0311d50c86a785",
+    "request_ra": 243.16090909200005,
+    "request_dec": -12.75691536288889,
+    "size_arcmin": 70.0,
+    "REGION": "S655",
+    "PLATEID": "03YK",
+    "DATE_OBS": "1983-07-10T11:45",
+    "PLTLABEL": "J8651",
+    "SURVEY": "SERC-EJ",
+    "EXPOSURE": "60.0"
+  }
+]

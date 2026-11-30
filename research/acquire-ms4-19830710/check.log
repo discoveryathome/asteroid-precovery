@@ -1,0 +1,61 @@
+WARNING: FITSFixedWarning: 'datfix' made the change 'Invalid time in DATE-OBS '11:45''. [astropy.wcs.wcs]
+{
+  "parent_file": "<session>/probe/big/walk_f0.180_s70.fits",
+  "parent_sha256": "97a283429d7050aaab517a96ba78f430b5df7129a16c6cb28c0311d50c86a785",
+  "parent_bytes": 12280320,
+  "NAXIS1": 2472,
+  "NAXIS2": 2472,
+  "REGION": "S655",
+  "PLATEID": "03YK",
+  "PLTLABEL": "J8651",
+  "DATE-OBS": "1983-07-10T11:45",
+  "EXPOSURE": 60.0,
+  "SURVEY": "SERC-EJ",
+  "TELESCOP": "UK Schmidt - Doubl",
+  "EMULSION": "IIIaJ",
+  "FILTER": "GG395",
+  "CNPIX1": 706,
+  "CNPIX2": 10774,
+  "XPIXELSZ": 25.2845,
+  "PLTSCALE": 67.2,
+  "identity_ok": true,
+  "request_centre_pix": [
+    1236.2050276903967,
+    1236.3055656391593
+  ],
+  "image_centre_pix": [
+    1235.5,
+    1235.5
+  ],
+  "wcs_control_offset_pix": 1.0705139154725303,
+  "wcs_control_ok": true,
+  "published_position_pix": [
+    105.44029147161764,
+    2338.4075441369587
+  ],
+  "pixel_scale_arcsec": 1.6991184000000001,
+  "published_position_margin_pix": 105.44029147161764,
+  "footprint_ok": true,
+  "roundtrip_arcsec": 1.9184653865522705e-11,
+  "subcutout": {
+    "file": "data/S655-03YK-19830710-sub.fits",
+    "bounds_zero_based": [
+      29,
+      182,
+      2262,
+      2415
+    ],
+    "shape": [
+      153,
+      153
+    ],
+    "sha256": "42439f0e85b3d252cff2478e89f7baf8bf15ced1dd80a6229bb078ad14902013",
+    "published_position_pix": [
+      76.44029147161764,
+      76.40754413695868
+    ],
+    "pixels_identical_to_parent": true,
+    "wcs_shift_consistent": true
+  },
+  "published_time_utc": "1983-07-10T11:46:27.840"
+}
